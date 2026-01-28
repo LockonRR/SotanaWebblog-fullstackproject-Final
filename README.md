@@ -69,3 +69,27 @@ The Laravel framework is open-sourced software licensed under the [MIT license](
 =======
 # Employees
 >>>>>>> 8e132b2f73ba9e13b8f108baf6b313b669e02507
+
+---เริ่ม----
+composer install
+npm install
+php artisan storage:link
+
+---เพิ่มข้อมูล---
+php artisan db:seed --class=CategorySeeder
+php artisan db:seed --class=PostsSeeder
+php artisan db:seed --class=AdminUserSeeder
+
+
+#CategorySeeder สร้างหมวดหมู่ของโพสต์
+#PostsSeeder สร้างโพสต์จำลอง
+#AdminUserSeeder สร้าง user admin
+name:Admin User
+email:admin@example.com
+pass:password123
+
+---ในกรณีมีบัคหรืออัพเดตข้อมูล----
+php artisan cache:clear
+php artisan config:clear
+php artisan route:clear
+
